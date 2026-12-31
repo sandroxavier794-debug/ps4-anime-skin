@@ -1,0 +1,20 @@
+SANDRO - PS4 ANIME BLUE SKIN
+
+FILES
+- sandro-ps4-anime-skin.css
+- skin-art.png
+
+HOW TO USE
+1. Create a PUBLIC GitHub repository (for example: ps4-anime-skin).
+2. Upload both files into the repository root.
+3. In the repository, open Settings > Pages.
+4. Under Build and deployment, choose Deploy from a branch, select main and /(root), then Save.
+5. Wait for GitHub Pages to publish. Your CSS URL will look like:
+   https://YOUR-USERNAME.github.io/ps4-anime-skin/sandro-ps4-anime-skin.css
+6. Paste that full URL into GamePad Viewer > Edit CSS URL.
+
+IMPORTANT
+- Replace YOUR-USERNAME with your GitHub username.
+- Keep both files in the same folder; the CSS loads skin-art.png by relative path.
+- Select the PlayStation 4 skin before applying the Edit CSS URL.
+- This is an initial custom overlay. Verify alignment in the viewer; controller layout can vary by GamePad Viewer version.
