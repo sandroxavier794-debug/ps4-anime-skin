@@ -1,0 +1,21 @@
+/* SANDRO - PS4 Anime Blue Skin for GamePad Viewer
+   Keep skin-art.png in the same folder as this CSS file. */
+.edit .controller.ds4,
+.controller.edit {
+  background: url("./skin-art.png") center center / 100% 100% no-repeat !important;
+  background-color: transparent !important;
+}
+
+/* Blue/cyan glow for button feedback */
+.edit .button.pressed,
+.edit .trigger.pressed,
+.edit .bumper.pressed,
+.edit .stick.pressed {
+  filter: brightness(1.35) drop-shadow(0 0 7px #00c8ff) !important;
+}
+
+/* Match the D-pad and analog rings to the artwork */
+.edit .face,
+.edit .stick {
+  filter: drop-shadow(0 0 4px rgba(0, 190, 255, .65));
+}
